@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Book for Little Lady ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="scrapbook">
+
+        <!-- COVER -->
+        <section class="cover" id="cover">
+            <div class="cover-decoration">🌷 ✨ 🌷</div>
+            <p class="small-title">A LITTLE COLLECTION OF LOVE</p>
+
+            <h1>A Little Book<br>for Little Lady</h1>
+
+            <p class="cover-message">
+                A few words, countless memories,
+                and a little reminder of how special you are.
+            </p>
+
+            <button onclick="openBook()">Open Your Book ♡</button>
+            <div class="cover-decoration">♡ 🌸 ♡</div>
+        </section>
+
+        <!-- BOOK PAGES -->
+        <section class="book" id="book">
+
+            <div class="page" id="page">
+                <span class="page-number" id="page-number">01</span>
+
+                <div class="page-decoration">🌸</div>
+
+                <h2 id="page-title">A little reminder...</h2>
+
+                <p id="page-message">
+                    You make ordinary moments feel special.
+                    I hope you never forget how appreciated you are.
+                </p>
+
+                <div class="page-decoration">♡</div>
+            </div>
+
+            <div class="page-controls">
+                <button onclick="previousPage()">← Previous</button>
+                <button onclick="nextPage()">Next →</button>
+            </div>
+
+            <div class="photo-section">
+                <h3>Our Little Memories 📸</h3>
+                <p>One day, fill these pages with beautiful memories.</p>
+
+                <label for="photo-upload" class="upload-button">
+                    + Add Photos
+                </label>
+
+                <input type="file" id="photo-upload" accept="image/*" multiple>
+
+                <div id="photo-gallery"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
